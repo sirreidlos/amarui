@@ -4,6 +4,8 @@ A small x86_64 kernel in Rust, written to learn how an OS works from boot upward
 
 The early stages follow Philipp Oppermann's "Writing an OS in Rust". On top of that, amarui moves to bootloader 0.11 with UEFI and BIOS disk images, draws text to the framebuffer, logs over serial, and runs an async task executor.
 
+![amarui booting in QEMU](docs/run.png)
+
 ## What works
 
 - Boots under BIOS and UEFI
